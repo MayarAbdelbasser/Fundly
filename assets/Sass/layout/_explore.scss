@@ -1,0 +1,13 @@
+.explore {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3em;
+  &__heading {
+    font-size: 2em;
+  }
+  .funds {
+    justify-content: center;
+    width: 100%;
+  }
+}

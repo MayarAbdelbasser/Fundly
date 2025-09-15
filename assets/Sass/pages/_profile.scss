@@ -1,0 +1,61 @@
+.profile {
+  background-color: #f9fafb;
+  padding: 2em 0;
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  &__square {
+    display: flex;
+    padding: 1em;
+    @include borderRadius(12px);
+    border: 3px solid $light-grey;
+    background-color: $light-color;
+  }
+  .user {
+    gap: 20px;
+    align-items: center;
+  }
+  &__logo {
+    background-color: $main-color;
+    color: $light-color;
+    width: 60px;
+    aspect-ratio: 1/1;
+    @include borderRadius(50%);
+    @include d-flex;
+  }
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    &__name {
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+    &__email {
+      color: $dark-grey;
+      font-size: 0.8rem;
+    }
+  }
+  &__funds {
+    flex-direction: column;
+    gap: 40px;
+
+    p {
+      font-size: 1.25rem;
+    }
+    &__title {
+      font-weight: bold;
+    }
+  }
+  .active-funds,
+  .pending-funds {
+    margin-top: 3em;
+    margin-bottom: 3em;
+    display: grid;
+    gap: 20px;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 280px));
+  }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fundly</title>
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../assets/Sass/main.css" />
+  </head>
+  <body>
+    <!-- login section appears when click nav login -->
+    <section class="signin">
+      <div class="signin__container">
+        <a class="signin__logo text--edu" href="../index.html">Fundly</a>
+        <div class="signin__welcome">
+          <h3>Welcome Back</h3>
+          <p>Welcome back! Please enter your details</p>
+        </div>
+
+        <form class="signin__form" method="post">
+          <h2>Sign in</h2>
+          <p class="invalid">Please check your email and password.</p>
+          <div class="signin__form__email">
+            <label for="email">Email</label>
+            <input type="text" id="email" placeholder="Enter your email" />
+            <p class="requiredField"></p>
+          </div>
+          <div class="signin__form__password">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter your password"
+            />
+            <i class="fa-solid fa-eye-slash hidePassword password__toggle"></i>
+            <i class="fa-solid fa-eye showPassword active password__toggle"></i>
+            <p class="requiredField"></p>
+          </div>
+
+          <button type="submit" class="btn btn--main">Sign in</button>
+        </form>
+        <p class="signin__form__alter">
+          Don't have an account? <a href="./signup.html">Sign up</a>
+        </p>
+      </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../assets/js/login.js" type="module"></script>
+  </body>
+</html>

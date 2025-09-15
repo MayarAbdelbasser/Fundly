@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fundly</title>
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../assets/Sass/main.css" />
+  </head>
+  <body>
+    <!-- login section appears when click nav login -->
+    <section class="signin signup">
+      <div class="signin__container">
+        <a class="signin__logo text--edu" href="../index.html">Fundly</a>
+        <div class="signin__welcome">
+          <h3>Let's get start!</h3>
+          <p>Welcome! Please enter your details</p>
+        </div>
+
+        <form class="signin__form" method="post">
+          <div class="signin__form__name">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Enter your name" />
+            <p class="requiredField"></p>
+          </div>
+
+          <div class="signin__form__email">
+            <label for="email">Email</label>
+            <input type="text" id="email" placeholder="Enter your email " />
+            <p class="requiredField"></p>
+          </div>
+          <div class="signin__form__password">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter your password"
+            />
+            <i class="fa-solid fa-eye-slash hidePassword password__toggle"></i>
+            <i class="fa-solid fa-eye showPassword password__toggle active"></i>
+
+            <div class="signup__password__validation">
+              <p>Your Password must have at least:</p>
+              <ul>
+                <li class="length dot">Minimum 12 characters</li>
+                <li class="uppercase dot">1 uppercase letter</li>
+                <li class="lowercase dot">1 lowercase letter</li>
+                <li class="number dot">1 number</li>
+                <li class="symbol dot">1 symbol</li>
+              </ul>
+            </div>
+            <p class="requiredField"></p>
+          </div>
+
+          <button type="submit" class="btn btn--main">Sign up</button>
+        </form>
+        <p class="signin__form__alter">
+          Already have an account? <a href="./signin.html">Sign in</a>
+        </p>
+      </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../assets/js/formValidation.js"></script>
+    <script src="../assets/js/signup.js" type="module"></script>
+  </body>
+</html>

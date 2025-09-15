@@ -1,0 +1,205 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: $light-color;
+  padding: 8px 0;
+  &__container {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 20px;
+  }
+  .nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    @media (max-width: $breakpoint-medium) {
+      padding-bottom: 20px;
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      background-color: $light-color;
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  .nav--active {
+    display: flex;
+  }
+  &__nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    &__list {
+      display: flex;
+      align-items: center;
+
+      @media (max-width: $breakpoint-medium) {
+        flex-direction: column;
+      }
+      gap: 20px;
+      a {
+        font-size: 1.2 rem;
+        line-height: 27px;
+        font-weight: 500;
+      }
+    }
+    &--link {
+      color: $black-color;
+      &:hover {
+        @include hoverVal("transparent", $main-color);
+      }
+    }
+    &--active {
+      color: $main-color;
+      &:hover {
+        @include hoverVal("transparent", $main-color);
+      }
+    }
+  }
+  .header__btns__profile {
+    p {
+      color: $black-color;
+    }
+  }
+
+  // header__logo
+  &__logo {
+    color: $main-color;
+    font-weight: bolder;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+  // header__btns
+  &__btns {
+    position: relative;
+    display: inline-block;
+    &__anonymous {
+      text-align: center;
+      display: none;
+      gap: 20px;
+      @media (max-width: $breakpoint-medium) {
+        flex-direction: column;
+        align-items: stretch;
+      }
+    }
+    &__profile {
+      @include d-flex;
+      display: none;
+      gap: 8px;
+      border: 0;
+      width: 100%;
+      .rotate {
+        transform: rotate(180deg);
+        -webkit-transform: rotate(180deg);
+        -moz-transform: rotate(180deg);
+        -ms-transform: rotate(180deg);
+        -o-transform: rotate(180deg);
+      }
+      i {
+        @include d-flex;
+        background-color: $light-grey;
+        width: 40px;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        -webkit-border-radius: 50%;
+        -moz-border-radius: 50%;
+        -ms-border-radius: 50%;
+        -o-border-radius: 50%;
+      }
+      &__dropdown {
+        display: none;
+        overflow: hidden;
+        padding: 10px;
+        position: absolute;
+        right: 0;
+        background-color: $light-color;
+        box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+        z-index: 1;
+        width: 150%;
+
+        li {
+          cursor: pointer;
+          color: $black-color;
+        }
+        border-radius: 10px;
+        -webkit-border-radius: 10px;
+        -moz-border-radius: 10px;
+        -ms-border-radius: 10px;
+        -o-border-radius: 10px;
+      }
+    }
+    .activeDropDown {
+      @include hoverVal($light-grey, $black-color);
+    }
+    &__arrow-up {
+      width: 0;
+      height: 0;
+      border-left: 5px solid transparent;
+      border-right: 5px solid transparent;
+      border-top: 8px solid black;
+      transition: 0.5s;
+      -webkit-transition: 0.5s;
+      -moz-transition: 0.5s;
+      -ms-transition: 0.5s;
+      -o-transition: 0.5s;
+    }
+    &__active {
+      display: flex;
+    }
+    .show {
+      display: block;
+    }
+  }
+
+  //burger menu
+  &__toggle {
+    background-color: transparent;
+    cursor: pointer;
+    display: none;
+    @media (max-width: $breakpoint-medium) {
+      display: block;
+      margin-left: auto;
+    }
+    span {
+      display: block;
+      width: 25px;
+      height: 3px;
+      margin: 5px auto;
+      background-color: $main-color;
+      border-radius: 5px;
+      -webkit-border-radius: 5px;
+      -moz-border-radius: 5px;
+      -ms-border-radius: 5px;
+      -o-border-radius: 5px;
+    }
+    //to change to x when click on it
+    &--active {
+      display: block;
+      span {
+        display: block;
+        &:nth-child(2) {
+          opacity: 0;
+        }
+        &:first-child {
+          transform: translateY(8px) rotate(45deg);
+          -webkit-transform: translateY(8px) rotate(45deg);
+          -moz-transform: translateY(8px) rotate(45deg);
+          -ms-transform: translateY(8px) rotate(45deg);
+          -o-transform: translateY(8px) rotate(45deg);
+        }
+        &:last-child {
+          transform: translateY(-8px) rotate(-45deg);
+          -webkit-transform: translateY(-8px) rotate(-45deg);
+          -moz-transform: translateY(-8px) rotate(-45deg);
+          -ms-transform: translateY(-8px) rotate(-45deg);
+          -o-transform: translateY(-8px) rotate(-45deg);
+        }
+      }
+    }
+  }
+}

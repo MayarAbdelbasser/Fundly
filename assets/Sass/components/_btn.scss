@@ -1,0 +1,62 @@
+.btn {
+  padding: 12px 20px;
+  text-transform: capitalize;
+  cursor: pointer;
+  border: 0;
+  font-size: 1rem;
+  &--secondary {
+    background-color: $light-color;
+    border: 1px solid $light-grey;
+    color: $black-color;
+    &:hover {
+      @include hoverVal($light-grey);
+    }
+    &:hover:enabled {
+      @include hoverVal($light-grey);
+    }
+  }
+  &--warning {
+    background-color: $red-color;
+    border: 1px solid $red-color;
+    color: $light-color;
+    &:hover {
+      @include hoverVal("#ba0b02");
+    }
+    &:hover:enabled {
+      @include hoverVal($light-grey);
+    }
+  }
+  &--main {
+    background-color: $main-color;
+    border: 1px solid $main-color;
+
+    color: white;
+    &:hover:enabled {
+      @include hoverVal($dark-color, $light-color);
+      border: 1px solid $dark-color;
+    }
+  }
+  &--light {
+    background-color: $light-color;
+    border: 1px solid $light-color;
+    &:hover:enabled {
+      @include hoverVal($light-grey, $black-color);
+    }
+  }
+  &:disabled {
+    cursor: not-allowed;
+    background-color: $light-grey;
+    border-color: $light-grey;
+  }
+
+  border-radius: 10px;
+  transition: 0.5s;
+  -webkit-transition: 0.5s;
+  -moz-transition: 0.5s;
+  -ms-transition: 0.5s;
+  -o-transition: 0.5s;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}

@@ -1,0 +1,28 @@
+body {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.text--oswald {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.text--edu {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+@media (min-width: $breakpoint-medium) {
+  :root {
+    font-size: 15px;
+  }
+}
+@media (min-width: $breakpoint-xl) {
+  :root {
+    font-size: 18px;
+  }
+}

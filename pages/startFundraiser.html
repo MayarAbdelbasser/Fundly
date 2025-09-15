@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- main style sheet -->
+    <link rel="stylesheet" href="../assets/Sass/main.css" />
+  </head>
+  <body>
+    <main class="start">
+      <a class="header__logo text--edu" href="/index.html">Fundly</a>
+
+      <section>
+        <h1 class="start__heading">Start a Fundraiser</h1>
+        <p class="start__p">
+          Create your fundraising campaign in just a few simple steps
+        </p>
+      </section>
+      <section class="start__progress">
+        <div class="start__progress__steps">
+          <p>Step <span class="start__progress__currentStep">1</span> of 7</p>
+          <p><span class="strat__progress__percentage">14%</span> completed</p>
+        </div>
+        <div class="start__progress__currentWidth">
+          <div></div>
+        </div>
+        <div class="start__progress__numbers">
+          <p class="active">1</p>
+          <p>2</p>
+          <p>3</p>
+          <p>4</p>
+          <p>5</p>
+          <p>6</p>
+          <p>7</p>
+        </div>
+      </section>
+      <section class="start__container">
+        <!-- cause -->
+        <div class="start__cause step">
+          <h2 class="start__container__header">Choose a Cause</h2>
+          <p class="start__container__address">
+            Select the category that best describes your fundraiser
+          </p>
+          <div class="start__cause__options start__options">
+            <div id="Technology">
+              <i class="fa-solid fa-laptop"></i>
+              <p>Technology</p>
+            </div>
+            <div id="Arts">
+              <i class="fa-solid fa-palette"></i>
+              <p>Arts</p>
+            </div>
+            <div id="Community">
+              <i class="fa-solid fa-handshake"></i>
+              <p>Community</p>
+            </div>
+            <div id="Education">
+              <i class="fa-solid fa-book"></i>
+              <p>Education</p>
+            </div>
+            <div id="Health">
+              <i class="fa-regular fa-hospital"></i>
+              <p>Health</p>
+            </div>
+            <div id="Games">
+              <i class="fa-solid fa-gamepad"></i>
+              <p>Games</p>
+            </div>
+            <div id="Food">
+              <i class="fa-solid fa-bowl-food"></i>
+              <p>Food</p>
+            </div>
+            <div id="Fashion">
+              <i class="fa-solid fa-shirt"></i>
+              <p>Fashion</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- for -->
+        <div class="start__for step">
+          <h2 class="start__container__header">Who is this fundraiser for?</h2>
+          <p class="start__container__address">
+            Let us know who will benefit from this fundraiser
+          </p>
+          <div class="start__for__options start__options">
+            <div id="Fundraising for themselves">
+              <i class="fa-solid fa-user"></i>
+              <section>
+                <p class="start__options__title">For me</p>
+                <p class="start__options__details">
+                  I am raising funds for myself
+                </p>
+              </section>
+            </div>
+            <div id="Fundraising for someone they know">
+              <i class="fa-solid fa-users"></i>
+              <section>
+                <p class="start__options__title">For someone I know</p>
+                <p class="start__options__details">
+                  I am raising funds for a friend, family member, or
+                  organization
+                </p>
+              </section>
+            </div>
+          </div>
+        </div>
+
+        <!-- amount -->
+        <div class="start__amount step">
+          <h2 class="start__container__header">Set Your Goal Amount</h2>
+          <p class="start__container__address">
+            How much would you like to raise for your fundraiser?
+          </p>
+          <div>
+            <div class="start__amount__goal">
+              <p class="start__amount__goal__title">Fundraising Goal</p>
+              <div class="start__amount__goal__input">
+                <input type="text" placeholder="0" min="0" />
+              </div>
+
+              <p class="start__amount__goal__invalid">
+                Please make sure your goal is less than 1,000,000 & greater than
+                0
+              </p>
+            </div>
+            <div class="start__amount__popular">
+              <p>Popular goal amounts</p>
+              <div class="start__amount__popular__options">
+                <button>$ 500</button>
+                <button>$ 1,000</button>
+                <button>$ 2,500</button>
+                <button>$ 5,000</button>
+                <button>$ 10,000</button>
+                <button>$ 25,000</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- image -->
+        <div class="start__image step">
+          <h2 class="start__container__header">Upload an Image</h2>
+          <p class="start__container__address">
+            Add a compelling image to help tell your story
+          </p>
+          <div class="start__image__container">
+            <label for="input-file" id="drop-area">
+              <input type="file" id="input-file" accept="image/*" hidden />
+              <div id="img-view">
+                <div id="img-contain">
+                  <p class="icon">📷</p>
+                  <div>
+                    <p class="title">
+                      Drop your image here, or click to browse
+                    </p>
+                    <p class="support">Supports JPG, PNG, GIF up to 1OMB</p>
+                  </div>
+                </div>
+                <div class="buttons">
+                  <p class="btn btn--secondary">Choose File</p>
+                </div>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- title -->
+        <div class="start__title step">
+          <h2 class="start__container__header">Fundraiser Title</h2>
+          <p class="start__container__address">
+            Write a clear, compelling title for your fundraiser
+          </p>
+          <div>
+            <div class="start__title__container">
+              <p class="start__title__container__title">Title</p>
+              <input
+                type="text"
+                placeholder="Help me fund my dream project"
+                class="start__title__container__input"
+              />
+              <p class="start__title__container__footer">
+                Make it specific and personal
+              </p>
+            </div>
+            <div class="start__title__tips">
+              <p>Tips for a great title:</p>
+              <div class="start__tilte__tips__list">
+                <ul>
+                  <li>Be specific about what you're raising money for</li>
+                  <li>Include emotional words that connect with donors</li>
+                  <li>Keep it under 60 characters for best results</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- story -->
+        <div class="start__story step">
+          <h2 class="start__container__header">Tell Your Story</h2>
+          <p class="start__container__address">
+            Share why this fundraiser matters and how donations will help
+          </p>
+          <div>
+            <div class="start__story__container">
+              <p class="start__story__container__title">Your Story</p>
+              <textarea
+                placeholder="Tell potential donors about your cause. What happened? Who will this help? How will the funds be used? The more details you provide, the more likely you are to receive donations."
+                class="start__story__container__input"
+              ></textarea>
+            </div>
+            <div class="start__story__tips">
+              <p>What makes a compelling story:</p>
+              <div class="start__story__tips__list">
+                <div class="do">
+                  <p>Do include:</p>
+                  <ul>
+                    <li>Personal details and background</li>
+                    <li>Specific funding goals and timeline</li>
+                    <li>How the money will be used</li>
+                    <li>Updates on progress</li>
+                  </ul>
+                </div>
+                <div class="avoid">
+                  <p>Avoid:</p>
+                  <ul>
+                    <li>Vague or generic descriptions</li>
+                    <li>Too much personal information</li>
+                    <li>Unrealistic expectations</li>
+                    <li>Negative or demanding tone</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="start__controls">
+        <button class="btn btn--secondary back" type="button">Back</button>
+        <button class="btn btn--main next" type="button">Next</button>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../assets/js/startFundraisers.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+header {
+  background: #3175b4;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.dashboard {
+  background-color: #fafafa;
+  margin-top: 20px;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  &__section {
+    padding: 1em;
+    @include borderRadius(12px);
+    border: 3px solid $light-grey;
+    background-color: $light-color;
+  }
+}
+table {
+  width: 100%;
+  margin-top: 20px;
+  text-align: center;
+  td,
+  th {
+    border: 1px solid $light-grey;
+    padding: 10px;
+  }
+  button {
+    width: 100%;
+    font-size: 0.75rem !important;
+  }
+  a {
+    font-size: 0.75rem;
+    color: $green-color;
+  }
+}
+table tr:nth-child(odd) {
+  background-color: $light-grey;
+}

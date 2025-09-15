@@ -1,0 +1,161 @@
+.controls {
+  background-color: $light-color;
+  padding: 2.5em 2em 2em;
+  border: 1px solid #ececf0;
+  margin-top: 2em;
+  @include borderRadius(12px);
+  box-shadow: 0px 0px 2px 0px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  &__search {
+    position: relative;
+    input {
+      @include borderRadius(10px);
+      background-color: #ececf0;
+      border: 0;
+      padding: 1em 3em;
+      width: 100%;
+      color: #6a7282;
+      margin-top: 14px;
+      font-size: 0.9rem;
+
+      &::placeholder {
+        color: #6a7282;
+      }
+    }
+    &::before {
+      content: "\f002";
+      font: var(--fa-font-solid);
+      position: absolute;
+      left: 17px;
+      top: 30px;
+      font-size: 1rem;
+      color: #6a7282;
+    }
+  }
+  &__categories {
+    margin-top: 2em;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+  }
+}
+.funds {
+  @include transition();
+  margin-top: 3em;
+  margin-bottom: 3em;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 350px));
+  gap: 20px;
+  &__error {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    min-height: 300px;
+    i {
+      font-size: 3em;
+      color: $dark-grey;
+    }
+    &__title {
+      font-size: 1.5rem;
+    }
+    &__address {
+      color: $dark-grey;
+      font-size: 1.25rem;
+    }
+  }
+}
+.fund {
+  display: flex;
+  flex-direction: column;
+  @include borderRadius(12px);
+  border: 1px solid $light-grey;
+  cursor: pointer;
+
+  &__img {
+    position: relative;
+    overflow: hidden;
+    p {
+      position: absolute;
+      @include d-flex;
+      @include borderRadius(50px);
+      background-color: $light-color;
+      color: $black-color;
+      padding: 5px;
+      font-size: 0.8rem;
+      top: 10px;
+      left: 10px;
+    }
+    img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      @include borderRadius(12px 12px 0 0);
+      @include transition;
+    }
+  }
+  &__info {
+    padding: 1.5em;
+    font-size: 0.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  &__title {
+    color: $black-color;
+    font-weight: bold;
+  }
+  &__details {
+    color: $dark-grey;
+  }
+  &__progress {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    .amount {
+      display: flex;
+      justify-content: space-between;
+      .fund__progress__amount {
+        color: $dark-grey;
+      }
+    }
+    .width {
+      width: 100%;
+      background-color: #d6e3f0;
+      height: 8px;
+      @include borderRadius(10px);
+      .width__fill {
+        @include borderRadius(10px);
+        background-color: $main-color;
+        height: 100%;
+        width: 30%;
+      }
+    }
+    .fund__progress__donationNumbers {
+      color: $dark-grey;
+    }
+  }
+  .fund__footer {
+    color: $dark-grey;
+    padding: 1em 0;
+    border-top: 1px solid $light-grey;
+
+    span {
+      font-weight: bold;
+    }
+  }
+  &:hover {
+    box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.2);
+  }
+  &:hover img {
+    @include borderRadius(12px 12px 0 0);
+    transform: scale(1.05);
+    -webkit-transform: scale(1.05);
+    -moz-transform: scale(1.05);
+    -ms-transform: scale(1.05);
+    -o-transform: scale(1.05);
+  }
+}

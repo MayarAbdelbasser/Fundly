@@ -1,0 +1,28 @@
+// abstract
+@import "./abstracts/variables";
+@import "./abstracts/mixins";
+
+//base
+@import "./base/reset";
+@import "./base/typography";
+
+// components
+@import "./components/btn";
+@import "./components/label";
+@import "./components/requiredField";
+
+// layout
+@import "./layout/grid";
+@import "./layout/header";
+@import "./layout/hero";
+@import "./layout/explore";
+@import "./layout/login";
+@import "./layout/footer";
+
+//pages
+@import "./pages/about";
+@import "./pages/startFundraiser";
+@import "./pages/fundraisers";
+@import "./pages/fundDetails";
+@import "./pages/profile";
+@import "./pages/dashboard";

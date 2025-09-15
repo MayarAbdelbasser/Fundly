@@ -1,0 +1,55 @@
+.hero {
+  @include d-flex;
+  flex-direction: column;
+  background: linear-gradient(to right, rgba(49, 117, 180, 0.4)),
+    url(../images/hero.jpg) fixed 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 80dvh;
+  text-align: center;
+  gap: 20px;
+
+  &__heading {
+    font-size: 4rem;
+    color: $light-color;
+    width: 70%;
+  }
+
+  &__btns {
+    @include d-flex;
+    gap: 10px;
+    button {
+      border-radius: 10px;
+      -webkit-border-radius: 10px;
+      -moz-border-radius: 10px;
+      -ms-border-radius: 10px;
+      -o-border-radius: 10px;
+    }
+  }
+
+  &__footer {
+    color: $light-color;
+    line-height: 32px;
+    font-size: 1rem;
+    width: 70%;
+  }
+  @media (max-width: $breakpoint-medium) {
+    &__btns {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
+}
+.help {
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  padding: 3em;
+  gap: 20px;
+  background-color: #eff6ff;
+
+  &__heading {
+    font-size: 2rem;
+  }
+}

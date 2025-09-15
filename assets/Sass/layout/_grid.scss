@@ -1,0 +1,23 @@
+.container {
+  width: 90%;
+  margin-right: auto;
+  margin-left: auto;
+
+  @media (min-width: $breakpoint-small) {
+    width: 540px;
+  }
+  @media (min-width: $breakpoint-medium) {
+    width: 720px;
+  }
+  @media (min-width: $breakpoint-large) {
+    width: 960px;
+  }
+  @media (min-width: $breakpoint-xl) {
+    width: 1140px;
+  }
+}
+body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}

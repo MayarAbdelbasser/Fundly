@@ -1,0 +1,23 @@
+@mixin hoverVal($bgColor: "transparent", $fontColor: $black-color) {
+  background-color: $bgColor;
+  color: $fontColor;
+}
+@mixin d-flex() {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@mixin transition() {
+  transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  -o-transition: 0.3s;
+}
+@mixin borderRadius($value) {
+  border-radius: $value;
+  -webkit-border-radius: $value;
+  -moz-border-radius: $value;
+  -ms-border-radius: $value;
+  -o-border-radius: $value;
+}
